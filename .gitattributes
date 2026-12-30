@@ -1,0 +1,8 @@
+# Keep the original bytes of the world and its checksum manifest.
+* -text whitespace=cr-at-eol
+*.mca binary
+*.dat binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.html -diff linguist-generated=true
