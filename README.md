@@ -4,9 +4,11 @@
 
 Project CESC 的 Minecraft 校园纪念地图与影像记录。
 
-**[下载六中拾光 · 第六版 ZIP](https://raw.githubusercontent.com/Project-CESC/MC-map-raw/main/liuzhong/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89%C2%B7%E7%AC%AC%E5%85%AD%E7%89%88/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89-%E7%AC%AC%E5%85%AD%E7%89%88-Java1.20.1.zip)**　·　[查看存档目录](liuzhong/六中拾光·第六版/WuhanVI_Album6)　·　[浏览相册与校对记录](liuzhong/六中拾光·第六版/打开与校对.md)
+**[下载六中拾光 · 第八版 ZIP](https://raw.githubusercontent.com/Project-CESC/MC-map-raw/main/liuzhong/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89%C2%B7%E7%AC%AC%E5%85%AB%E7%89%88/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89-%E7%AC%AC%E5%85%AB%E7%89%88-Java1.20.1.zip)**　·　[查看存档目录](liuzhong/六中拾光·第八版/WuhanVI_Album8)　·　[浏览第八版相册](liuzhong/六中拾光·第八版/README.md)
 
-![六中拾光，从跑道看教学楼折面](liuzhong/六中拾光·第六版/46-从跑道看折面.jpg)
+![六中拾光 · 主教学楼的蓝色课桌与折面教室](liuzhong/六中拾光·第八版/预览/H8_WIDE.jpg)
+
+第八版《课间十分钟》重做了教室、实验室、宿舍和公共空间的陈设。打开存档后即可在和平难度下用创造模式参观。桌椅、仪器和电梯主要用于展示。
 
 ## 将六中地图导入本地
 
@@ -14,8 +16,8 @@ Project CESC 的 Minecraft 校园纪念地图与影像记录。
 
 ### 1. 取出世界文件夹
 
-- **只想玩地图**　点击上方下载链接，解压 `六中拾光-第六版-Java1.20.1.zip`，取出完整的 `WuhanVI_Album6` 文件夹。若链接无法直接下载，可打开 [GitHub 上的存档文件](liuzhong/六中拾光·第六版/六中拾光-第六版-Java1.20.1.zip)，点击下载原始文件。
-- **已经下载或克隆整个仓库**　从 `liuzhong/六中拾光·第六版/` 直接复制 `WuhanVI_Album6`。如果下载的是 `MC-map-raw-main.zip`，先解压整包，进入同一路径取出世界文件夹。两种方法任选一种。
+- **只想玩地图**　点击上方下载链接，解压 `六中拾光-第八版-Java1.20.1.zip`，取出完整的 `WuhanVI_Album8` 文件夹。若链接无法直接下载，可打开 [GitHub 上的存档文件](liuzhong/六中拾光·第八版/六中拾光-第八版-Java1.20.1.zip)，点击下载原始文件。
+- **已经下载或克隆整个仓库**　从 `liuzhong/六中拾光·第八版/` 直接复制 `WuhanVI_Album8`。如果下载的是 `MC-map-raw-main.zip`，先解压整包，进入同一路径取出世界文件夹。两种方法任选一种。
 
 ### 2. 找到当前实例的 saves
 
@@ -29,11 +31,11 @@ Project CESC 的 Minecraft 校园纪念地图与影像记录。
 
 ### 3. 复制并检查层级
 
-把 **整个 `WuhanVI_Album6` 文件夹** 复制进 `saves`。已有同名世界时，先给新副本改名，例如 `WuhanVI_Album6_copy`，以免覆盖自己的进度。
+把 **整个 `WuhanVI_Album8` 文件夹** 复制进 `saves`。已有同名世界时，先给新副本改名，例如 `WuhanVI_Album8_copy`，以免覆盖自己的进度。
 
 ```text
 saves/
-└── WuhanVI_Album6/
+└── WuhanVI_Album8/
     ├── level.dat
     ├── icon.png
     ├── resources.zip
@@ -48,11 +50,11 @@ saves/
 
 ### 4. 进入游戏
 
-启动刚才选定的实例，进入「单人游戏」，选择 **六中拾光 · 第六版 · 转角与回廊**。导入前已经停在列表页时，先回主菜单再进入。
+启动刚才选定的实例，进入「单人游戏」，选择 **六中拾光 · 第八版 · 课间十分钟**。导入前已经停在列表页时，先回主菜单再进入。
 
 | 遇到的问题 | 优先检查 |
 | --- | --- |
-| 世界没有出现 | 核对实例目录和 `level.dat` 的位置。若有两层 `WuhanVI_Album6`，把直接包含 `level.dat` 的内层移到 `saves` 下 |
+| 世界没有出现 | 核对实例目录和 `level.dat` 的位置。若有两层 `WuhanVI_Album8`，把直接包含 `level.dat` 的内层移到 `saves` 下 |
 | 跑道、墙面或标识颜色异常 | 检查 `resources.zip` 是否和 `level.dat` 同级。暂时关闭冲突的全局材质包后重新进入 |
 | 提示存档版本不兼容 | 确认启动的是 Java 版 1.20.1。需要尝试其他版本时请使用副本 |
 

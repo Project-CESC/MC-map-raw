@@ -1,0 +1,76 @@
+{
+  "minecraft": "1.20.1",
+  "forge": "47.4.32",
+  "java": 17,
+  "worldDataVersion": 3465,
+  "resourcePackFormat": 15,
+  "levelName": "六中拾光 · 第八版 · 课间十分钟",
+  "instance": "1.20.1-Forge-47.4.32-SixPack",
+  "worldFolder": "WuhanVI_Album8",
+  "files": {
+    "WuhanVI_Album8/icon.png": "bf3e47e6036492d69d3c75121fac1e3c348a4b8d1b1ec13dd8b7fda763dd7488",
+    "WuhanVI_Album8/level.dat": "54a04cb467e8a94507584d33fec36918323048ae6ba2fb456758f198d4af2272",
+    "WuhanVI_Album8/region/r.-1.-1.mca": "d13f6eb783bd38e6c080da325f000d118e4c60a47af97f22e5bf8b0ae42e7b36",
+    "WuhanVI_Album8/region/r.-1.0.mca": "f3adf07f77b71bb9e744a217e33a72709f40ad22dd4171e10bba820f8e75cb56",
+    "WuhanVI_Album8/region/r.0.-1.mca": "2e9213908783466d42b3db5882cbf2519557bc29a41d628f1a280c06db2c56f3",
+    "WuhanVI_Album8/region/r.0.0.mca": "4146b8e8d18c690f9f6f2435ec007bf916449ff6c92d697f17d3a25428642c8e",
+    "WuhanVI_Album8/resources.zip": "174b9b45d73aaadbb006ef4287a170175ee7729e43025305d5053c66283dc137"
+  },
+  "zip": {
+    "name": "六中拾光-第八版-Java1.20.1.zip",
+    "sha256": "c83739f7cbba4198c2aa9c268771843f7c81234493782d899b1f6e8d2859a5b2",
+    "bytes": 1853244
+  },
+  "validation": {
+    "check": {
+      "airwell": 27,
+      "underOnly": 688,
+      "bays": 160,
+      "cars": 49,
+      "walkTargets": 4218,
+      "uniqueSupports": 3885,
+      "doors": 530,
+      "staircases": 14,
+      "runs": 116,
+      "blocks": 950449
+    },
+    "versionComparison": {
+      "added": 6658,
+      "removed": 3363,
+      "changed": 10139
+    },
+    "blockModels": 260,
+    "states": 219,
+    "textures": 370,
+    "nonAirStates": 761,
+    "roomPrograms": {
+      "1": [
+        "chem_vent",
+        "chem_glass",
+        "exhibit",
+        "chem_vent"
+      ],
+      "2": [
+        "micro",
+        "bio",
+        "bio",
+        "micro"
+      ],
+      "3": [
+        "electric",
+        "physics",
+        "physics2",
+        "robot"
+      ],
+      "4": [
+        "bio403",
+        "physics_digital",
+        "geo401",
+        "media"
+      ]
+    },
+    "pairedVariants": 41,
+    "olderFilesChecked": 7
+  },
+  "testScope": "逐块回读、Minecraft 1.20.1 数据与资源解析、离线可通行性检查。未以实际游戏画面验收。"
+}
