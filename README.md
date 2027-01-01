@@ -4,15 +4,25 @@
 
 Project CESC 的 Minecraft 校园纪念地图与影像记录。
 
+## 六中拾光 · 第九版
+
+**[下载第九版整合包 ZIP](https://raw.githubusercontent.com/Project-CESC/MC-map-raw/main/liuzhong/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89%C2%B7%E7%AC%AC%E4%B9%9D%E7%89%88/%E5%8F%91%E5%B8%83/CESC-Album9-0.4.2-MC1.20.1-Forge47.4.32.zip)**　·　[安装与存档说明](liuzhong/六中拾光·第九版/发布/README.md)　·　[SHA-256](liuzhong/六中拾光·第九版/发布/SHA256SUMS.txt)
+
+**第九版 0.4.2** 已包含 CESC Core 0.3.0-p2 和校园地图。使用 Minecraft Java 1.20.1、Forge 47.4.32 与 64 位 Java 17。
+
+1. 下载上面的 ZIP，**不用解压**，直接拖进 PCL，按提示安装到新实例。请勿使用 GitHub 的整仓 ZIP。
+2. 启动 `CESC-Album9-0.4.2`，选择 **单人游戏 → 创建新的世界 → 地图模板 → 六中拾光 · 第九版 · 课间十分钟 → 从模板创建世界**。
+3. 以后从同一实例的存档列表进入。第九版依赖 Core，请保留原实例及内容锁。进入样板教室后可以空手右键吊灯和《课间手记》。
+
+从第九版起，项目按 [CESC Core 地图制作标准](docs/Core地图制作标准.md) 构建，并默认发布可导入启动器的整合包 ZIP。
+
+## 第八版 · 普通单人存档
+
 **[下载六中拾光 · 第八版 ZIP](https://raw.githubusercontent.com/Project-CESC/MC-map-raw/main/liuzhong/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89%C2%B7%E7%AC%AC%E5%85%AB%E7%89%88/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89-%E7%AC%AC%E5%85%AB%E7%89%88-Java1.20.1.zip)**　·　[查看存档目录](liuzhong/六中拾光·第八版/WuhanVI_Album8)　·　[浏览第八版相册](liuzhong/六中拾光·第八版/README.md)
 
 ![六中拾光 · 主教学楼的蓝色课桌与折面教室](liuzhong/六中拾光·第八版/预览/H8_WIDE.jpg)
 
 第八版《课间十分钟》重做了教室、实验室、宿舍和公共空间的陈设。打开存档后即可在和平难度下用创造模式参观。桌椅、仪器和电梯主要用于展示。
-
-## 地图版本与制作标准
-
-第八版是本仓库提供的普通存档。从第九版起，新作和修订采用 [CESC Core 地图制作标准](docs/Core地图制作标准.md)，以作者工程生成 `.cescmap` 模板。第九版目前限组内验收，未随此公开快照提供。Core 模板由配套实例的「地图模板」创建新世界。
 
 ## 将第八版六中地图导入本地
 
@@ -74,4 +84,4 @@ saves/
 
 [项目记录](docs/项目记录.md)　·　[存档校验](docs/存档校验.md)　·　[版本说明](liuzhong/六中拾光·整合包基线/开发基线.md)　·　[归档范围](docs/归档范围.md)
 
-地图按公开影像与校友回忆近似搭建。预览图来自方块模型的离线渲染，游戏内光照可能有所不同。
+地图按公开影像与校友回忆近似搭建。上方第八版预览图来自方块模型的离线渲染，游戏内光照可能有所不同。

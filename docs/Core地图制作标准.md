@@ -69,3 +69,27 @@ if ($LASTEXITCODE -ne 0) { throw '复验失败' }
 | 如何回退 | 保存原图及对应运行环境。已创建世界和模板分开。回退时恢复同一版本的 Core、档案、包、锁及世界副本，不能靠删锁强行重进 |
 
 交付目录分别存放 **作者工程、运行、验收、README、兼容性报告和版本校验**。运行目录只含目标组合需要的 `mods/` 和 `cesc/`，不得混入测试模组、测试存档、账号、缓存或原始素材。游戏中创建的进度留在实例 `saves/` 下。完成解包、逐项校验和复建后再清理一次性交接件。遵守各项许可和[公开范围](归档范围.md)，发布前单独核对 Git 变更。
+
+## 6　以后怎样发布
+
+**默认成品是一个可直接导入启动器的 CurseForge 格式 ZIP。** 每张地图单独发布一个可用版本，包含对应的 Core 运行文件、地图、配置和匹配的内容锁。玩家下载成品 ZIP，无需手动拷贝模组或解压地图。[第九版成品示例](../liuzhong/六中拾光·第九版/发布/README.md)
+
+单图 P2 版本按 [CurseForge 的 ZIP 结构](https://support.curseforge.com/support/solutions/articles/9000198500-exporting-a-modpack-for-curseforge-project-submission) 和 [PCL 导入逻辑](https://github.com/Meloong-Git/PCL/blob/main/Plain%20Craft%20Launcher%202/Modules/Minecraft/ModModpack.vb) 组织。根目录直接放 `manifest.json` 和 `overrides/`。不得多套一层文件夹。
+
+```text
+manifest.json
+overrides/
+├── mods/cesc-core.jar
+└── cesc/
+    ├── bootstrap.jar
+    ├── config.json
+    ├── content.lock.json
+    ├── maps/<稳定地图ID>.cescmap
+    └── profiles/sample.json
+```
+
+1. 先核实地图及随包运行文件的发布权限。内部试制件留在本地。许可或逻辑内容发生变更时递增地图版本，修改清单后用正式工具重建并生成新锁。保留旧实例和对应存档。
+2. 外层清单使用 `manifestType=minecraftModpack`、`manifestVersion=1`、`overrides=overrides`，锁定 Minecraft 版本及首选加载器，如 `forge-47.4.32`。清单名称采用便于区分的实例名，包含项目、地图和版本。完整内置运行文件并无额外下载项时，`files` 为空数组。不得夹带游戏本体、登录数据、启动器命令、调试模组或已有游玩记录。
+3. 默认文件名为 `CESC-<地图代号>-<版本>-MC<游戏版本>-Forge<加载器版本>.zip`。若使用多地图、共享素材包、DLC 或其他加载器，按目标档案重新部署并单独审核依赖清单。不得把其他实例的文件直接并入 ZIP。
+4. 在新的空目录按导入语义还原 `overrides`，检查文件清单、JAR 版本、SHA-256、地图摘要、依赖与锁，运行 plan 和 verify。记录启动器导入及游戏内验收的实际范围，尚未执行的步骤明确注明。保留本地测试证据。
+5. 提交时只放成品 ZIP、说明及校验文件。首页直接链接 ZIP，写明首次导入、建档、重进、旧版隔离和回退方式。推送后核对远端提交与下载文件的 SHA-256，避免把仓库源码 ZIP 当作成品分发。
