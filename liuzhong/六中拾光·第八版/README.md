@@ -1,6 +1,6 @@
 # 六中拾光 · 第八版 · 课间十分钟
 
-[下载世界 ZIP](https://raw.githubusercontent.com/Project-CESC/MC-map-raw/main/liuzhong/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89%C2%B7%E7%AC%AC%E5%85%AB%E7%89%88/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89-%E7%AC%AC%E5%85%AB%E7%89%88-Java1.20.1.zip)　·　[导入指南](../../README.md)　·　[存档目录](WuhanVI_Album8/)　·　[核对文件](../../docs/存档校验.md)
+[下载世界 ZIP](https://raw.githubusercontent.com/Project-CESC/MC-map-raw/main/liuzhong/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89%C2%B7%E7%AC%AC%E5%85%AB%E7%89%88/%E5%85%AD%E4%B8%AD%E6%8B%BE%E5%85%89-%E7%AC%AC%E5%85%AB%E7%89%88-Java1.20.1.zip)　·　[导入指南](#将第八版六中地图导入本地)　·　[存档目录](WuhanVI_Album8/)　·　[核对文件](../../docs/存档校验.md)
 
 使用 Minecraft Java 版 1.20.1，推荐 Forge 47.4.32 和 Java 17。把解压得到的整个 `WuhanVI_Album8` 文件夹放进该实例的 `saves`，保留其中的 `resources.zip`。在单人游戏中选择「六中拾光 · 第八版 · 课间十分钟」。
 
@@ -29,3 +29,51 @@
 | 生活馆 · 食堂内院 | 温室 · 种植架 |
 | --- | --- |
 | [![生活馆 · 食堂内院](预览/D8_COURT.jpg)](预览/D8_COURT.jpg) | [![温室 · 种植架](预览/GH8_GLASS.jpg)](预览/GH8_GLASS.jpg) |
+
+## 将第八版六中地图导入本地
+
+请使用 **Minecraft Java 版 1.20.1**。本项目使用 **Forge 47.4.32 和 64 位 Java 17**，地图无需额外模组。页首的 ZIP 是单人世界存档，基岩版无法直接打开。
+
+### 1. 取出世界文件夹
+
+- **只想玩地图**　点击上方下载链接，解压 `六中拾光-第八版-Java1.20.1.zip`，取出完整的 `WuhanVI_Album8` 文件夹。若链接无法直接下载，可打开 [GitHub 上的存档文件](六中拾光-第八版-Java1.20.1.zip)，点击下载原始文件。
+- **已经下载或克隆整个仓库**　从 `liuzhong/六中拾光·第八版/` 直接复制 `WuhanVI_Album8`。如果下载的是 `MC-map-raw-main.zip`，先解压整包，进入同一路径取出世界文件夹。两种方法任选一种。
+
+### 2. 找到当前实例的 saves
+
+先退出正在游玩的世界。新实例可以先启动一次，进入主菜单后退出。在启动器中选择准备游玩的版本，打开这个版本的游戏目录，再打开 `saves` 文件夹。没有时可以在该目录下新建 `saves`。
+
+| 使用方式 | 如何定位存档目录 |
+| --- | --- |
+| PCL 等启动器开启版本隔离 | 从所选实例的版本设置打开游戏目录。常见位置为 `.minecraft\versions\<实例名>\saves` |
+| Windows 默认游戏目录，未启用版本隔离 | 按 `Win + R`，输入 `%APPDATA%\.minecraft\saves`，按回车 |
+| 其他启动器或自定义路径 | 找到当前实例实际使用的游戏目录，在其中打开 `saves` |
+
+### 3. 复制并检查层级
+
+把 **整个 `WuhanVI_Album8` 文件夹** 复制进 `saves`。已有同名世界时，先给新副本改名，例如 `WuhanVI_Album8_copy`，以免覆盖自己的进度。
+
+```text
+saves/
+└── WuhanVI_Album8/
+    ├── level.dat
+    ├── icon.png
+    ├── resources.zip
+    └── region/
+        ├── r.-1.-1.mca
+        ├── r.-1.0.mca
+        ├── r.0.-1.mca
+        └── r.0.0.mca
+```
+
+打开世界文件夹就应看到 `level.dat`。保留 `resources.zip` 的文件名和压缩状态，它是这张地图的专用材质包。
+
+### 4. 进入游戏
+
+启动刚才选定的实例，进入「单人游戏」，选择 **六中拾光 · 第八版 · 课间十分钟**。导入前已经停在列表页时，先回主菜单再进入。
+
+| 遇到的问题 | 优先检查 |
+| --- | --- |
+| 世界没有出现 | 核对实例目录和 `level.dat` 的位置。若有两层 `WuhanVI_Album8`，把直接包含 `level.dat` 的内层移到 `saves` 下 |
+| 跑道、墙面或标识颜色异常 | 检查 `resources.zip` 是否和 `level.dat` 同级。暂时关闭冲突的全局材质包后重新进入 |
+| 提示存档版本不兼容 | 确认启动的是 Java 版 1.20.1。需要尝试其他版本时请使用副本 |
